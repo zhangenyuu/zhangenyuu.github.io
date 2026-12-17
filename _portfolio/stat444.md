@@ -7,4 +7,4 @@ excerpt: "Selected notes on regularized regression, nonparametric regression, sm
 
 These are selected excerpts from my personal notes on STAT 444: Statistical Learning - Advanced Regression at the University of Waterloo, covering ridge regression, lasso, nonparametric regression, smoothing splines, kernel methods, regression trees, bagging, and boosting. 
 
-[View Sample Notes (PDF)](/files/stat444.pdf)
+[View Personal Course Notes (PDF)](/files/stat444.pdf)

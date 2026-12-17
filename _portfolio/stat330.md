@@ -7,4 +7,4 @@ excerpt: "Selected notes on multivariate probability distributions, maximum like
 
 These are selected excerpts from my personal notes for STAT 330: Mathematical Statistics at the University of Waterloo, covering probability distributions, estimation theory, convergence in distribution, asymptotic properties of estimators, and likelihood ratio tests.
 
-[View Sample Notes (PDF)](/files/stat330.pdf)
+[View Personal Course Notes (PDF)](/files/stat330.pdf)
